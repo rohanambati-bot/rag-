@@ -3,7 +3,9 @@
 
 **Capstone UE23CS320B | Phase 3 | Project ID: 1**
 **Guide:** Dr. Monika Goyal
-**Team:** Manoj R · Lakshay Mittal · Keerthan P V · Rohan A
+**Team:** [Manoj R](https://github.com/Manoj-R27) · Lakshay Mittal · Keerthan P V · Rohan A
+
+**Historical submission:** the archived Phase 3 submission was uploaded by Manoj R ([31 August 2026](https://github.com/rohanambati-bot/rag-/commit/e6e5091ff0a381e17d4ba0ab7177903edd59f116)) on the `cap-phase3` branch. For the maintained framework and current evaluation instructions, use `main`; the archive is a historical artifact.
 
 ---
 
